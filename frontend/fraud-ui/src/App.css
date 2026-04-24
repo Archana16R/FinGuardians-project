@@ -1,0 +1,282 @@
+body {
+  font-size: 20px;
+}
+/* 🌌 GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0b1220, #020617);
+  color: #e2e8f0;
+}
+
+/* LOGIN */
+.login {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.login input {
+  padding: 12px;
+  width: 220px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #111827;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.sidebar p {
+  cursor: pointer;
+  margin: 15px 0;
+  font-size: 16px;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.sidebar p:hover {
+  color: #38bdf8;
+  transform: translateX(5px);
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* BIG NUMBERS */
+.card h2 {
+  font-size: 28px;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #94a3b8;
+}
+
+/* INPUT PANEL */
+.panel {
+  background: #1e293b;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.panel h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* INPUTS */
+input {
+  padding: 12px;
+  margin: 8px;
+  border-radius: 8px;
+  border: none;
+  width: 160px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* RESULT COLORS */
+.high {
+  color: #ef4444;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.medium {
+  color: #f59e0b;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.low {
+  color: #22c55e;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* GRAPH */
+.graph {
+  width: 70%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+/* TABLE */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: #0f172a;
+  padding: 10px;
+}
+
+.table td {
+  padding: 10px;
+  text-align: center;
+}
+
+.big-result {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* LOGIN ANIMATION UI */
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 300px;
+  animation: fadeIn 1s ease-in-out;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.login-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.login-input:focus {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HOME PAGE */
+.home-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  text-align: center;
+}
+
+.home-title {
+  font-size: 48px;
+  color: #38bdf8;
+  margin-bottom: 10px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  color: #cbd5e1;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  padding: 15px 30px;
+  font-size: 20px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #38bdf8;
+}
